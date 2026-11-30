@@ -1,7 +1,7 @@
 # Student details using simple variables
 name = "prayaga.dheeraj"
 age = 17
-attendance = 97.5
+attendance = "100%"
 
 # Display the dashboard
 print("=" * 30)
